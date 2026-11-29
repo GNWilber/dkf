@@ -17,7 +17,7 @@
 
 const ANNOUNCEMENT = "";
 const ANNOUNCEMENT_EXPIRY = "";
-const BANNER = "https://cdn.discordapp.com/attachments/1447411841562181652/1575958822567149629/image.png?ex=6b0b2d87&is=6b09dc07&hm=64a605908ad9aea56e3e016c311ce60a2ba6fe8f8e7c1096484109adf22a0f0e&animated=true";
+const BANNER = "https://cdn.discordapp.com/attachments/1447411841562181652/1576420274805678281/image.png?ex=6b0cdb49&is=6b0b89c9&hm=a98569f3ebd37df046b74ff9b69af843afb70bd8bc6554805c96ed2e4450b473&animated=true";
 // Banner normal URL: https://github.com/GNWilber/websites/blob/main/dkf/ (używane przez bota Discord)
 
 // Lista krajów używanych do filtrowania (emoji → nazwa). Tylko te się wyświetlą.
@@ -623,7 +623,7 @@ const MOVIES = [
     altName: "Międzyświat",
     year: 2025,
     filmweb: "https://www.filmweb.pl/film/Mi%C4%99dzy%C5%9Bwiat-2025-10112649",
-    date: "01.01.2027",
+    date: "22.01.2027",
     flag: "🇭🇰",
     author: "@Damian",
     poster: "https://image.tmdb.org/t/p/original/gHCe5fnfeO3Ae7rH8mjtICHXI5B.jpg"
