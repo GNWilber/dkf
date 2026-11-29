@@ -17,7 +17,7 @@
 
 const ANNOUNCEMENT = "";
 const ANNOUNCEMENT_EXPIRY = "";
-const BANNER = "https://cdn.discordapp.com/attachments/1447411841562181652/1576420274805678281/image.png?ex=6b0cdb49&is=6b0b89c9&hm=a98569f3ebd37df046b74ff9b69af843afb70bd8bc6554805c96ed2e4450b473&animated=true";
+const BANNER = "https://cdn.discordapp.com/attachments/1447411841562181652/1576720867998564523/image.png?ex=6b0df33c&is=6b0ca1bc&hm=06ad43448d93051d94ea668bcc8ee46627a092fa30ccb10aaa1b619051256b6e&animated=true";
 // Banner normal URL: https://github.com/GNWilber/websites/blob/main/dkf/ (używane przez bota Discord)
 
 // Lista krajów używanych do filtrowania (emoji → nazwa). Tylko te się wyświetlą.
