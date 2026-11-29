@@ -635,7 +635,7 @@ const MOVIES = [
     altName: "Płomienie",
     year: 2018,
     filmweb: "https://www.filmweb.pl/film/P%C5%82omienie-2018-784582",
-    date: "08.01.2027",
+    date: "01.01.2027",
     flag: "🇰🇷 🇯🇵",
     author: "@Muzg",
     poster: "https://image.tmdb.org/t/p/original/rKJfIDa5qEOLaHrx2tgptoLVR9l.jpg"
