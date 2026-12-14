@@ -623,7 +623,7 @@ const MOVIES = [
     altName: "Międzyświat",
     year: 2025,
     filmweb: "https://www.filmweb.pl/film/Mi%C4%99dzy%C5%9Bwiat-2025-10112649",
-    date: "22.01.2027",
+    date: "29.01.2027",
     flag: "🇭🇰",
     author: "@Damian",
     poster: "https://image.tmdb.org/t/p/original/gHCe5fnfeO3Ae7rH8mjtICHXI5B.jpg"
