@@ -16,6 +16,7 @@
 // },
 //
 // Mapowanie nicków z kolejki (Discord) -> `author`:
+// derwanow -> @Łukasz
 // Apokali-Venom Hipster-Under-Rock -> @Damian
 // nielot -> @Adam
 // Adriana.Kozak -> @Ada
