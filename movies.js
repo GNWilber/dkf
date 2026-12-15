@@ -1,9 +1,9 @@
 // DANE FILMÓW — edytuj tutaj, aby dodać lub usunąć filmy. FORMAT DATY: DD.MM.YYYY
 // Pole `id` gwarantuje stałość kodów rankingu — dla każdego nowego filmu wpisz kolejną wolną liczbę
-// (obecnie następne wolne: 53). Jeśli je pominiesz, strona przypisze je automatycznie.
+// (obecnie następne wolne: 54). Jeśli je pominiesz, strona przypisze je automatycznie.
 // Pole `romaji` jest opcjonalne (czytelny zapis alfabetem łacińskim dla tytułów japońskich, koreańskich, cyrylicy itp.).
 // {
-//   id: 53,
+//   id: 54,
 //   name: "",
 //   romaji: "",
 //   altName: "",
@@ -14,6 +14,16 @@
 //   author: "@",
 //   poster: ""
 // },
+//
+// Mapowanie nicków z kolejki (Discord) -> `author`:
+// Apokali-Venom Hipster-Under-Rock -> @Damian
+// nielot -> @Adam
+// Adriana.Kozak -> @Ada
+// MUZG -> @Muzg
+// Kornel -> @Kornel
+// Hiszpan -> @Hiszpan
+// Martin -> @Martin
+// Nicramus -> @Nicramus
 
 const ANNOUNCEMENT = "";
 const ANNOUNCEMENT_EXPIRY = "";
@@ -639,6 +649,17 @@ const MOVIES = [
     flag: "🇰🇷 🇯🇵",
     author: "@Muzg",
     poster: "https://image.tmdb.org/t/p/original/rKJfIDa5qEOLaHrx2tgptoLVR9l.jpg"
+  },
+  {
+    id: 53,
+    name: "This Is Spinal Tap",
+    altName: "Oto Spinal Tap",
+    year: 1984,
+    filmweb: "https://www.filmweb.pl/film/Oto+Spinal+Tap-1984-8454",
+    date: "08.01.2027",
+    flag: "🇺🇸",
+    author: "@Nicramus",
+    poster: "https://image.tmdb.org/t/p/original/b3lllDltoBws5uKZzBYVSjpjjJx.jpg"
   }
 ];
 
