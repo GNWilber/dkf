@@ -77,7 +77,7 @@ function getNextMovie(sortedMovies) {
 
 // DISPLAY HELPERS
 function displayName(movie) {
-  const base = movie.romaji ? `${movie.name} / ${movie.romaji}` : movie.name;
+  const base = movie.romaji ? `${movie.name} - ${movie.romaji}` : movie.name;
   return movie.altName ? `${base} (${movie.altName})` : base;
 }
 function extractFlags(movie) {
